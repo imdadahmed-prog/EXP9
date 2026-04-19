@@ -5,7 +5,7 @@ public static void main(String[] args) {
 try {
 // Writing data to file
 FileWriter writer = new FileWriter("student.txt");
-writer.write("Name: NANDA\n");
+writer.write("Name: IMDAD\n");
 writer.write("Department: Mech\n");
 writer.write("University: Karunya Institute\n");
 writer.close();
